@@ -23,7 +23,7 @@
 
 ## 🚀 Featured Project
 
-### 🚂 [The Last Train](https://github.com/Saadcodes-In/PF_Project_TheLastTrain_i262503_i262517)
+### 🚂 [The Last Train](https://github.com/Saadcodes-In/The-Last-Train-Game)
 A text-based rescue game written in **C++**. The player moves through a 5-floor building, collects items, solves clues, and tries to board the last train.
 
 **Concepts used:** 2D/3D arrays, pointers, structs, file save/load, C-strings
